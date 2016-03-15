@@ -3,8 +3,6 @@ For example, select the drop-down form up and down :
 <select multiple="multiple" size="2">
   <option value ="">...</option>
   <option value ="">...</option>
-  <option value="">...</option>
-  <option value="">...</option>
 </select>
 <dl>
  <dt>...</dt>
