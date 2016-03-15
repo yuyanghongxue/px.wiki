@@ -1,10 +1,10 @@
   After yesterday's study, I find a lot of insufficient place. In the following places is not very skilled, I also need to strengthen practice.
 For example, select the drop-down form up and down :
 <select multiple="multiple" size="2">
-  <option value ="volvo">Volvo</option>
-  <option value ="saab">Saab</option>
-  <option value="opel">Opel</option>
-  <option value="audi">Audi</option>
+  <option value ="">...</option>
+  <option value ="">...</option>
+  <option value="">...</option>
+  <option value="">...</option>
 </select>
 <dl>
  <dt>...</dt>
